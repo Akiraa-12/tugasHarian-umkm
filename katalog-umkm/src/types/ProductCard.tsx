@@ -1,10 +1,10 @@
-export type { ProductCardProps } from "./product";
+import type { Product } from "./product";                                           
 
-interface productCardProps {
+export interface ProductCardProps {
   product: Product;
 }
 
-function ProductCard({ product }: productCardProps) {
+function ProductCard({ product }: ProductCardProps) {
     const isOutOfStock = product.stock === 0;
 
     return ( 
