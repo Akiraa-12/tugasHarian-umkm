@@ -55,14 +55,14 @@
 export type ProductStatus = 'active' | 'draft'
 
 export interface Product {
-  id: number
-  sku: string          // ← tambahkan baris ini
-  name: string
-  description: string
-  price: number
-  stock: number
-  status: ProductStatus
-  category_id: number
-  merchant_name: string
-  created_at: string
+  id: number;
+  name: string;
+  description: string;
+  price: number;
+  stock: number;
+  status: productStatus
+  merchant_name: string;
+  created_at: string;
+  created_id: number;
 }
+
