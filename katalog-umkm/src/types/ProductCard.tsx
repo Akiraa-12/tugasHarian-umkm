@@ -18,12 +18,19 @@ function ProductCard({ product }: ProductCardProps) {
         <p>
             <strong>Rp. {product.price.toLocaleString("id-ID")}</strong>
         </p>
+
+        <p className="product-sku">
+    <small>Kode SKU: {product.sku}</small>
+    </p>
      
      <p> {isOutOfStock ? "Stok Habis" : `Stok: ${product.stock}`} </p>
 
      <p>
         <small>UMKM: {product.merchant_name}</small>
      </p>
+
+    
+
     </article>
     );
 }

@@ -4,6 +4,7 @@ import type { Product } from '../types/product'
 export const products: Product[] = [
   {
     id: 1,
+    sku: 'KRP-001',                    // ← tambahkan
     name: 'Keripik Tempe Original',
     description: 'Keripik tempe renyah tanpa pengawet, kemasan 250 gram.',
     price: 18000,
@@ -15,10 +16,11 @@ export const products: Product[] = [
   },
   {
     id: 5,
+    sku: 'KRD-005',                    // ← tambahkan
     name: 'Kerudung Segi Empat Motif',
     description: 'Kerudung voal segi empat, motif bunga.',
     price: 65000,
-    stock: 0, // Stok habis untuk menguji tampilan conditional rendering
+    stock: 0,
     status: 'active',
     category_id: 3,
     merchant_name: 'Butik Kirana',
@@ -26,6 +28,7 @@ export const products: Product[] = [
   },
   {
     id: 3,
+    sku: 'BRW-003',                    // ← tambahkan
     name: 'Brownies Kukus Cokelat',
     description: 'Brownies kukus lembut, satu loyang isi 8 potong.',
     price: 35000,

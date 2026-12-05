@@ -10,3 +10,5 @@ export function formatMinOrder(amount: number): string {
 
   return `Min. order ${formatted}`
 }
+
+// helper 
