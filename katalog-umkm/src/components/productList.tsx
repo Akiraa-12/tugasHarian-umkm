@@ -7,7 +7,7 @@ interface ProductListProps {
 }
 
 function ProductList({ products }: ProductListProps) {
-  // 1. Tangani kondisi jika daftar produk kosong (Empty State)
+  // 1. Tangani kondisi jika daftar produk kosong (Empty State) helper
   if (products.length === 0) {
     return <p className="empty-message">Belum ada produk untuk ditampilkan.</p>
   }
