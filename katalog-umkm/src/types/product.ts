@@ -57,10 +57,11 @@ export type ProductStatus = 'active' | 'draft'
 export interface Product {
   id: number;
   name: string;
+  sku: string;
   description: string;
   price: number;
   stock: number;
-  status: productStatus
+  status: ProductStatus;
   merchant_name: string;
   created_at: string;
   created_id: number;
