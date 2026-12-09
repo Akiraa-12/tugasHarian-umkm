@@ -126,6 +126,7 @@ import ProductList from './components/productList';
 import { products } from './Data/products';
 import MerchantList from './components/merchantList';
 import { merchants } from './Data/merchant';
+import ProductCounter from "./components/ProductCounter";
 
 function App() {
   return (
@@ -139,6 +140,7 @@ function App() {
       <ProductList products={products} />
       <h2>Direktori Mitra UMKM</h2>
       <MerchantList merchants={merchants} />
+      <ProductCounter/>
     </main>
   )
 }
