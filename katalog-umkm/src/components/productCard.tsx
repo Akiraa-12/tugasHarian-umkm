@@ -23,6 +23,10 @@ function ProductCard({ product }: ProductCardProps) {
       <p>
         <strong>{formatRupiah(product.price)}</strong>
       </p>
+
+    <p>
+      <small>code sku :</small>
+    </p>
     </article>
   );
 }
