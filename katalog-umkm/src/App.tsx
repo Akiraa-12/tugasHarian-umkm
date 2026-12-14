@@ -120,27 +120,53 @@
 // }
 
 // export default App
-import "./App.css";
-// src/App.tsx
-import ProductList from './components/productList';
-import { products } from './Data/products';
-import MerchantList from './components/merchantList';
-import { merchants } from './Data/merchant';
+// import "./App.css";
+// // src/App.tsx
+// import ProductList from './components/productList';
+// import MerchantList from './components/merchantList';
+// import { merchants } from './Data/merchant';
+// import ProductCounter from "./components/productCounter";
 
+// function App() {
+//   return (
+//     <main style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 16px' }}>
+//       <header>
+//         <h1>Mini Katalog UMKM</h1>
+//         <p>Menampilkan produk pilihan lokal</p>
+//       </header>
+//       {/* TODO: Render komponen ProductList dan kirimkan data products lewat props */}
+//       <h2>Direktori Mitra UMKM</h2>
+//       <ProductList />
+//       <MerchantList merchants={merchants} />
+//       <ProductCounter/>
+//     </main>
+//   )
+// }
+
+// export default App
+
+// src/App.tsx
+import MerchantList from "./components/merchantList";
+import ProductCounter from "./components/productCounter";
+import { merchants } from "./Data/merchant";
+import ProductsPage from "./pages/productPage";
 function App() {
   return (
-    <main style={{ maxWidth: '1000px', margin: '0 auto', padding: '24px 16px' }}>
+    <main
+      style={{ maxWidth: "1000px", margin: "0 auto", padding: "24px 16px" }}
+    >
       <header>
         <h1>Mini Katalog UMKM</h1>
-        <p>Menampilkan {products.length} produk pilihan lokal</p>
+        <p>Menampilkan produk pilihan lokal</p>
       </header>
 
-      {/* TODO: Render komponen ProductList dan kirimkan data products lewat props */}
-      <ProductList products={products} />
-      <h2>Direktori Mitra UMKM</h2>
+      <ProductsPage />
+
       <MerchantList merchants={merchants} />
+
+      <ProductCounter />
     </main>
-  )
+  );
 }
 
-export default App
+export default App;

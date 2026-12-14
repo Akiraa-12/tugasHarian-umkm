@@ -10,6 +10,7 @@ export const merchants: Merchant[] = [
     is_open: true,
     min_order: 25000,
     promo_text: 'Diskon 10% min. belanja 50rb',
+    sku: ''
   },
   {
     id: 2,
@@ -19,6 +20,7 @@ export const merchants: Merchant[] = [
     rating: 4.5,
     is_open: true,
     min_order: 0,
+    sku: ''
   },
   {
     id: 3,
@@ -29,6 +31,7 @@ export const merchants: Merchant[] = [
     is_open: false,
     min_order: 15000,
     promo_text: 'Gratis ongkir area kota',
+    sku: ''
   },
   {
     id: 4,
@@ -38,6 +41,7 @@ export const merchants: Merchant[] = [
     rating: 4.2,
     is_open: true,
     min_order: 30000,
+    sku: ''
   },
   {
     id: 5,
@@ -48,6 +52,7 @@ export const merchants: Merchant[] = [
     is_open: false,
     min_order: 0,
     promo_text: 'Beli 2 gratis 1',
+    sku: ''
   },
   {
     id: 6,
@@ -57,5 +62,6 @@ export const merchants: Merchant[] = [
     rating: 4.9,
     is_open: true,
     min_order: 50000,
+    sku: ''
   },
 ]
