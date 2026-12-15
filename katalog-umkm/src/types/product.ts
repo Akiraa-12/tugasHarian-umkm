@@ -13,4 +13,15 @@ export interface Product {
   created_id: number;
 }
 
+export type CreateProductInput = Omit<Product, "id" | "created_at">;
 //product baru
+
+// export interface UpdateProductInput {
+//   name: string;
+//   description: string;
+//   price: number;
+//   stock: number;
+//   status: productStatus;
+//   category_id: number;
+//   merchant_name: string;
+// }
