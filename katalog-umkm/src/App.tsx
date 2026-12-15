@@ -149,8 +149,8 @@
 import MerchantList from "./components/merchantList";
 import ProductCounter from "./components/productCounter";
 import { merchants } from "./Data/merchant";
-import ProductsPage from "./pages/productPage";
-import SimpleFormPreview from "./form/SimpleFormPreview";
+// import ProductsPage from "./pages/productPage";
+import SimpleFormPreview from "./components/SimpleFormPreview";
 
 function App() {
   return (
@@ -162,7 +162,7 @@ function App() {
         <p>Menampilkan produk pilihan lokal</p>
       </header>
 
-      <ProductsPage />
+      {/* <ProductsPage /> */}
 
       <MerchantList merchants={merchants} />
 
